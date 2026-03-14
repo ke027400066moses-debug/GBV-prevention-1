@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenya GBV Policy – Advanced Intelligent Overview (March 2026)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #d32f2f; --secondary: #388e3c; --accent: #1976d2;
+            --dark: #121212; --light: #f5f5f5; --white: #ffffff; --gray: #e0e0e0;
+            --bg: var(--light); --text: var(--dark); --card: var(--white);
+        }
+        body.dark-mode {
+            --bg: #0d1117; --text: #c9d1d9; --card: #161b22; --gray: #30363d;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin:0; background: var(--bg); color: var(--text); line-height:1.7; transition: all 0.3s; }
+        header { background: linear-gradient(to right, var(--primary), #b71c1c); color: white; text-align:center; padding:3.5rem 1rem; box-shadow:0 6px 15px rgba(0,0,0,0.3); }
+        header h1 { margin:0; font-size:3rem; }
+        .toggle { position:fixed; top:20px; right:20px; background:var(--card); padding:0.8rem; border-radius:50%; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,0.2); z-index:1000; }
+        .container { max-width:1200px; margin:-2.5rem auto 3rem; padding:2.5rem; background:var(--card); border-radius:16px; box-shadow:0 12px 40px rgba(0,0,0,0.2); }
+        .timeline { position:relative; max-width:900px; margin:2.5rem auto; }
+        .timeline::after { content:''; position:absolute; width:8px; background:var(--accent); top:0; bottom:0; left:50%; margin-left:-4px; border-radius:4px; }
+        .timeline-item { padding:1.2rem 2.5rem; position:relative; background:var(--card); border-radius:12px; margin:1.5rem 0; box-shadow:0 4px 12px rgba(0,0,0,0.15); transition: transform 0.3s; }
+        .timeline-item:hover { transform:scale(1.02); }
+        .timeline-item.left { left:0; width:45%; text-align:right; }
+        .timeline-item.right { left:55%; width:45%; }
+        .timeline-item::after { content:''; position:absolute; width:24px; height:24px; background:var(--primary); border:4px solid var(--accent); border-radius:50%; top:20px; }
+        .timeline-item.left::after { right:-12px; }
+        .timeline-item.right::after { left:-12px; }
+        .accordion-header { background:linear-gradient(to right, #ffebee, #ffcdd2); color:var(--primary); padding:1.2rem; cursor:pointer; border-radius:10px; font-weight:bold; display:flex; justify-content:space-between; align-items:center; margin:1rem 0; transition:all 0.3s; }
+        body.dark-mode .accordion-header { background:linear-gradient(to right, #2d1b1b, #3c1f1f); color:#ffcccc; }
+        .accordion-header:hover { opacity:0.9; }
+        .accordion-content { display:none; padding:1.5rem; border:1px solid var(--gray); border-top:none; border-radius:0 0 10px 10px; background:var(--card); }
+        .badge { padding:0.4rem 0.8rem; border-radius:20px; font-size:0.85rem; margin-left:0.5rem; }
+        .badge-pending { background:#ffecb3; color:#ef6c00; }
+        .badge-urgent { background:#ffcdd2; color:#d32f2f; font-weight:bold; }
+        .emergency { background:#fff3e0; border:4px solid #ef6c00; padding:2.5rem; text-align:center; border-radius:16px; margin:3rem 0; font-size:1.3rem; box-shadow:0 6px 20px rgba(239,108,0,0.2); }
+        footer { text-align:center; padding:2rem; background:var(--dark); color:white; font-size:0.95rem; }
+        @media (max-width:768px) { .timeline::after { left:30px; } .timeline-item { width:calc(100% - 80px)!important; left:60px!important; text-align:left!important; } }
+    </style>
+</head>
+<body>
+    <div class="toggle" onclick="document.body.classList.toggle('dark-mode')"><i class="fas fa-moon"></i></div>
+
+    <header>
+        <h1>National GBV Prevention & Response Policy – Kenya</h1>
+        <p>2014 Framework | 2025 Review Validated | 2026 TWG Intelligence (March 2026 Update)</p>
+    </header>
+
+    <div class="container">
+        <div class="timeline">
+            <div class="timeline-item left"><strong>May 26, 2025</strong><br>Policy Review Validated (Mövenpick, Nairobi)</div>
+            <div class="timeline-item right"><strong>Jan 2025</strong><br>TWG Gazetted (Nancy Baraza Chair)</div>
+            <div class="timeline-item left"><strong>Jan 27, 2026</strong><br>TWG Report Submitted to President Ruto</div>
+            <div class="timeline-item right"><strong>Feb 2026</strong><br>30-Day Cabinet Deadline Missed – CSO Push Continues</div>
+        </div>
+
+        <div class="accordion">
+            <div class="accordion-header"><i class="fas fa-shield-alt"></i> Core Objectives <i class="fas fa-chevron-down"></i></div>
+            <div class="accordion-content">
+                <p>Eliminate all GBV via survivor-centered, multi-sectoral action aligned with Constitution & laws.</p>
+                <ul><li>Prevention & norm change</li><li>Quality response services</li><li>Coordination & data systems</li><li>Resources & accountability</li></ul>
+            </div>
+        </div>
+
+        <div class="accordion">
+            <div class="accordion-header"><i class="fas fa-sync-alt"></i> 2025 Review Intelligence <i class="fas fa-chevron-down"></i></div>
+            <div class="accordion-content">
+                <p>Modernized for emerging threats: tech GBV, femicide surge, climate risks, intersectionality.</p>
+            </div>
+        </div>
+
+        <div class="accordion">
+            <div class="accordion-header"><i class="fas fa-gavel"></i> 2026 TWG Key Recommendations <i class="fas fa-chevron-down"></i></div>
+            <div class="accordion-content">
+                <ul>
+                    <li>Declare national crisis <span class="badge badge-urgent">Urgent</span></li>
+                    <li>Define femicide in Penal Code <span class="badge badge-pending">Pending</span></li>
+                    <li>Ban settlements & criminalize interference <span class="badge badge-urgent">Urgent</span></li>
+                    <li>Chemical castration for severe cases <span class="badge badge-pending">Pending</span></li>
+                    <li>Mandatory CCTV by Sept 2026 <span class="badge badge-pending">Timeline Set</span></li>
+                    <li>Response Fund, Upgraded MIS & Observatory <span class="badge badge-pending">Pending</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="emergency">
+            <h3><i class="fas fa-phone-volume fa-beat"></i> Immediate Support in Nairobi</h3>
+            <p>Dial <strong>1195</strong> – Free 24/7 GBV Hotline</p>
+            <p>Police Gender Desk, POLICARE/Recovery Centres, FIDA-Kenya, CREAW, NGEC</p>
+            <p>Report early (within 72 hrs ideal) for medical/legal support & justice</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Sources: gender.go.ke, ngeckenya.org, UN Women, TWG Report 2026, Amnesty Kenya | As of March 14, 2026</p>
+        <p>Stay safe, Moses – Call 1195 if you or someone needs help right now.</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                header.parentElement.classList.toggle('active');
+                const content = header.nextElementSibling;
+                content.style.display = content.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+</body>
+</html>
